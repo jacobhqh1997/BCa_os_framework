@@ -1,6 +1,6 @@
 # ***Integrated multicenter deep learning system for prognostic prediction in bladder cancer***
 
-© This code is made available for non-commercial academic purposes. 
+© This code is made available for non-commercial academic purposes. For guiding thought only.
 
 ## Overview
 Precise stratification of survival risk for bladder cancer (BCa) is critical for accurate personalized therapy. Here we present an interpretable and  integrated deep learning system for prognostication prediction in bladder cancer. We trained and validated two prognostic networks, MacroVisionNet and UniVisionNet. Inspired by the previous research "PathFinder", six potential BCa prognostic biomarkers were explored and evaluated.
